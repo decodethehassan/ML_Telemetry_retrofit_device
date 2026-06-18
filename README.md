@@ -1,5 +1,5 @@
 # ⚡ PV Fault Detection System
-### Single-Phase Photovoltaic Fault Diagnosis — Final Year Project
+### Single-Phase Photovoltaic Fault Diagnosis — Final Year Project(NUST)
 
 > A complete end-to-end pipeline for real-time fault detection in single-phase PV systems, built with XGBoost, rolling-window feature engineering, rule-based hysteresis logic, and hardware-deployable output.
 
